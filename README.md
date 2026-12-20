@@ -1,6 +1,6 @@
-# LAST DROP — legal pages
+# Dropkeeper — legal pages
 
-Privacy Policy and Terms of Use for the LAST DROP Android game, served with GitHub Pages.
+Privacy Policy and Terms of Use for the Dropkeeper Android game, served with GitHub Pages.
 
 - Privacy Policy: https://ganesh379.github.io/last-drop-legal/privacy-policy.html
 - Terms of Use: https://ganesh379.github.io/last-drop-legal/terms.html
