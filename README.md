@@ -1,0 +1,8 @@
+# LAST DROP — legal pages
+
+Privacy Policy and Terms of Use for the LAST DROP Android game, served with GitHub Pages.
+
+- Privacy Policy: https://ganesh379.github.io/last-drop-legal/privacy-policy.html
+- Terms of Use: https://ganesh379.github.io/last-drop-legal/terms.html
+
+Generated from the app with `dart run tool/export_legal.dart`; edit there, not here.
